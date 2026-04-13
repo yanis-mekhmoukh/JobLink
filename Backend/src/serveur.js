@@ -13,6 +13,8 @@ app.get("/test", (req, res) => {
     console.log("REQUÊTE REÇUE");
     res.send("OK");
 });
+
+
 if (ENV.NODE_ENV === 'production') {
     app.use(express.static(path.join(__dirname, 'client/build')));
 }
